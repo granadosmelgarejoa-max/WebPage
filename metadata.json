@@ -1,0 +1,6 @@
+{
+  "name": "KRYRON - Artículos Deportivos",
+  "description": "Equipamiento deportivo de alto rendimiento para entrenar, balones, ropa y uniformes personalizados, y accesorios para niños, jóvenes y adultos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
